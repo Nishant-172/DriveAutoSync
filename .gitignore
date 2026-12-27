@@ -1,0 +1,23 @@
+# Secrets & OAuth credentials (never commit)
+credentials.json
+token.json
+config.json
+
+# Runtime files & logs
+sync.log
+.sync.lock
+*.log
+
+# Build artifacts & binaries
+dist/
+build/
+*.exe
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
