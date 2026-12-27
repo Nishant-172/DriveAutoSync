@@ -35,7 +35,7 @@ pip install -r requirements.txt
 5. Rename the downloaded file to `credentials.json` and place it in the project root folder (`DriveAutoSync/credentials.json`).
 
 ## Usage
-- Double-click **`Launch DriveAutoSync.vbs`**, or run:
+- Double-click **`Launch_DriveAutoSync.vbs`**, or run:
   ```bash
   python app.py
   ```
