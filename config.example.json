@@ -1,0 +1,11 @@
+{
+  "imp_folder": "C:\\Users\\YOUR_NAME\\Desktop\\DriveSync\\IMP",
+  "normal_folder": "C:\\Users\\YOUR_NAME\\Desktop\\DriveSync\\NORMAL",
+  "drive_imp_folder_name": "IMP",
+  "drive_normal_folder_name": "NORMAL",
+  "schedule_enabled": true,
+  "schedule_time": "23:00",
+  "delete_after_upload": true,
+  "minimize_to_tray": true,
+  "run_on_startup": false
+}
